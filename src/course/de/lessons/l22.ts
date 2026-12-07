@@ -1,0 +1,335 @@
+import type { Lesson } from "../../../types.ts";
+
+const lesson: Lesson = {
+  id: 22,
+  title: "Umfahren oder umfahren?",
+  grammar: "Trennbare und doppelförmige Verben",
+  theme: "Reisen und Mobilität",
+  slides: [
+    {
+      title: "Lektion 22: Umfahren oder umfahren?",
+      html: "<p><i>Der Fahrer hat das Schild umgefahren</i> und <i>Der Fahrer hat das Schild umfahren</i> bedeuten fast das Gegenteil. Der Unterschied liegt in der Betonung und der Trennbarkeit. In dieser Lektion geht es um:</p><ul><li>trennbare Präfixe und ihre Bedeutungen: <i>ab-, an-, auf-, aus-, ein-, nach-, vor-, zu-</i></li><li>doppelförmige Präfixe: <i>durch-, über-, um-, unter-, wieder-</i></li><li>wörtliche und übertragene Bedeutung</li><li>Partizip II und <i>zu</i>-Infinitiv</li></ul><div class='tip'>Thema sind Reisen und Mobilität: Verkehr, Pendeln und nachhaltiges Reisen.</div>",
+    },
+    {
+      title: "Trennbare Verben: Wiederholung",
+      html: "<ul><li>Betonung auf dem Präfix: <b>AB</b>fahren, <b>AN</b>kommen.</li><li>Im Hauptsatz steht das Präfix am Ende: <span class='pt' data-say>Der Zug fährt um acht Uhr ab.</span></li><li>Partizip II: <b>ge</b> in der Mitte: <span class='pt' data-say>Wir sind pünktlich angekommen.</span></li><li>zu-Infinitiv: <b>zu</b> in der Mitte: <span class='pt' data-say>Es ist ratsam, früh einzuchecken.</span></li></ul><div class='tbl'><table><thead><tr><th>Präfix</th><th>Bedeutung</th><th>Beispiele</th></tr></thead><tbody><tr><td>ab-</td><td>weg, Ende</td><td>abfahren, abreisen, absagen</td></tr><tr><td>an-</td><td>Kontakt, Beginn</td><td>ankommen, anschnallen, anfangen</td></tr><tr><td>aus-</td><td>hinaus, Ende</td><td>aussteigen, ausfallen, ausbuchen</td></tr><tr><td>ein-</td><td>hinein</td><td>einsteigen, einchecken, einreisen</td></tr><tr><td>nach-</td><td>hinterher, Kontrolle</td><td>nachzahlen, nachfragen, nachholen</td></tr></tbody></table></div>",
+    },
+    {
+      title: "Doppelförmige Verben",
+      html: "<p>Die Präfixe <b>durch-, über-, um-, unter-, wieder-</b> können trennbar oder untrennbar sein, oft mit verschiedener Bedeutung:</p><ul><li><b>trennbar</b> (Präfix betont): meist <b>wörtlich, räumlich</b></li><li><b>untrennbar</b> (Stamm betont): meist <b>übertragen</b></li></ul><div class='tbl'><table><thead><tr><th>trennbar</th><th>untrennbar</th></tr></thead><tbody><tr><td>Er fährt das Schild <b>um</b>. (umstoßen)</td><td>Er <b>umfährt</b> den Stau. (darum herum fahren)</td></tr><tr><td>Die Fähre setzt uns <b>über</b>. (ans andere Ufer)</td><td>Sie <b>übersetzt</b> den Text. (in eine andere Sprache)</td></tr><tr><td>Er holt den Ball <b>wieder</b>. (zurückholen)</td><td>Er <b>wiederholt</b> die Frage. (noch einmal sagen)</td></tr><tr><td>Wir stellen uns <b>unter</b>. (Schutz suchen)</td><td>Man <b>unterstellt</b> ihm Absicht. (behaupten)</td></tr></tbody></table></div>",
+    },
+    {
+      title: "Partizip und zu-Infinitiv",
+      html: "<div class='tbl'><table><thead><tr><th></th><th>trennbar</th><th>untrennbar</th></tr></thead><tbody><tr><td>Partizip II</td><td>um<b>ge</b>fahren, über<b>ge</b>setzt</td><td>umfahren, übersetzt</td></tr><tr><td>zu-Infinitiv</td><td>um<b>zu</b>fahren, über<b>zu</b>setzen</td><td><b>zu</b> umfahren, <b>zu</b> übersetzen</td></tr></tbody></table></div><div class='ex'><p><span class='pt' data-say>Der LKW hat eine Ampel umgefahren.</span></p><p><span class='pt' data-say>Wir haben den Stau großräumig umfahren.</span></p><p><span class='pt' data-say>Es ist ratsam, die Baustelle zu umfahren.</span></p></div>",
+    },
+    {
+      title: "Weitere Paare",
+      html: "<div class='ex'><p><b>durchschauen:</b> <span class='pt' data-say>Ich schaue die Unterlagen kurz durch.</span> / <span class='pt' data-say>Ich habe seinen Trick durchschaut.</span></p><p><b>übergehen:</b> <span class='pt' data-say>Wir gehen zum nächsten Punkt über.</span> / <span class='pt' data-say>Man hat mich bei der Beförderung übergangen.</span></p><p><b>umgehen:</b> <span class='pt' data-say>Ein Gerücht geht um.</span> / <span class='pt' data-say>Er hat das Verbot umgangen.</span></p><p><b>unterhalten:</b> <span class='pt' data-say>Halt den Eimer unter!</span> / <span class='pt' data-say>Wir haben uns lange unterhalten.</span></p></div><div class='tip'>Im Zweifel: Die untrennbare Form ist häufiger und meist übertragen.</div>",
+    },
+  ],
+  vocab: [
+    { group: "Reisen und Mobilität", term: "der Pendler / die Pendlerin", gloss: "commuter" },
+    { group: "Reisen und Mobilität", term: "der Nahverkehr", gloss: "local public transport" },
+    { group: "Reisen und Mobilität", term: "der Fernverkehr", gloss: "long-distance transport" },
+    { group: "Reisen und Mobilität", term: "die Verspätung", gloss: "delay" },
+    { group: "Reisen und Mobilität", term: "der Anschluss", gloss: "connection" },
+    { group: "Reisen und Mobilität", term: "die Baustelle", gloss: "construction site, roadworks" },
+    { group: "Reisen und Mobilität", term: "die Umleitung", gloss: "diversion, detour" },
+    { group: "Reisen und Mobilität", term: "der Stau", gloss: "traffic jam" },
+    {
+      group: "Reisen und Mobilität",
+      term: "die Verkehrswende",
+      gloss: "transport transition (towards sustainability)",
+    },
+    { group: "Reisen und Mobilität", term: "das Lastenrad", gloss: "cargo bike" },
+    { group: "Reisen und Mobilität", term: "die Flugscham", gloss: "flight shame" },
+    { group: "Reisen und Mobilität", term: "die Fahrgastrechte", gloss: "passenger rights (Pl.)" },
+    {
+      group: "Kollokationen",
+      term: "den Anschluss verpassen",
+      gloss: "to miss the connection",
+      example: "Wegen der Verspätung habe ich den Anschluss verpasst.",
+    },
+    {
+      group: "Kollokationen",
+      term: "im Stau stehen",
+      gloss: "to be stuck in traffic",
+      example: "Jeden Morgen stehe ich eine halbe Stunde im Stau.",
+    },
+    {
+      group: "Kollokationen",
+      term: "eine Reise antreten",
+      gloss: "to set off on a journey",
+      example: "Sie hat die Reise trotz des Streiks angetreten.",
+    },
+    {
+      group: "Kollokationen",
+      term: "auf das Auto verzichten",
+      gloss: "to do without a car",
+      example: "Immer mehr Städter verzichten auf das eigene Auto.",
+    },
+    {
+      group: "Kollokationen",
+      term: "eine Entschädigung beantragen",
+      gloss: "to apply for compensation",
+      example: "Ab einer Stunde Verspätung können Sie eine Entschädigung beantragen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "ins Stocken geraten",
+      gloss: "to falter, come to a standstill",
+      example: "Der Ausbau der Radwege ist ins Stocken geraten.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "ausfallen",
+      gloss: "to be cancelled",
+      example: "Der Zug fällt heute leider aus.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "umsteigen",
+      gloss: "to change (trains); switch",
+      example: "Viele steigen vom Auto aufs Fahrrad um.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "einreisen",
+      gloss: "to enter (a country)",
+      example: "Für die Einreise brauchen Sie ein Visum.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "nachzahlen",
+      gloss: "to pay the difference",
+      example: "Im Zug musste ich zehn Euro nachzahlen.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "abreisen",
+      gloss: "to depart, leave",
+      example: "Wir reisen morgen früh ab.",
+    },
+    {
+      group: "Trennbare Verben",
+      term: "ausbuchen",
+      gloss: "to book up (ausgebucht = fully booked)",
+      example: "Der Zug ist komplett ausgebucht.",
+    },
+    { group: "Doppelförmige Verben", term: "umfahren (trennbar)", gloss: "to knock over (with a vehicle)" },
+    { group: "Doppelförmige Verben", term: "umfahren (untrennbar)", gloss: "to drive around, bypass" },
+    { group: "Doppelförmige Verben", term: "übersetzen (trennbar)", gloss: "to ferry across" },
+    { group: "Doppelförmige Verben", term: "übersetzen (untrennbar)", gloss: "to translate" },
+    { group: "Doppelförmige Verben", term: "durchschauen (untrennbar)", gloss: "to see through (a trick)" },
+    { group: "Doppelförmige Verben", term: "umgehen (untrennbar)", gloss: "to circumvent, avoid" },
+    { group: "Doppelförmige Verben", term: "umgehen mit (trennbar)", gloss: "to deal with, handle" },
+    { group: "Doppelförmige Verben", term: "übergehen (untrennbar)", gloss: "to pass over, ignore" },
+    { group: "Doppelförmige Verben", term: "übergehen zu (trennbar)", gloss: "to move on to" },
+    { group: "Doppelförmige Verben", term: "wiederholen (untrennbar)", gloss: "to repeat" },
+    { group: "Doppelförmige Verben", term: "unterstellen (untrennbar)", gloss: "to insinuate" },
+    { group: "Doppelförmige Verben", term: "sich unterstellen (trennbar)", gloss: "to take shelter" },
+    { group: "Register", term: "die Öffis", gloss: "public transport (umgangssprachlich)" },
+    { group: "Register", term: "der Zugbegleiter", gloss: "train conductor" },
+    { group: "Register", term: "die Bahncard", gloss: "German rail discount card" },
+    { group: "Register", term: "trampen", gloss: "to hitchhike" },
+  ],
+  exercises: [
+    {
+      type: "mc",
+      prompt: "Der LKW hat eine Ampel ___. (= umgestoßen)",
+      options: ["umfahren", "umgefahren", "geumfahren", "umzufahren"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Untrennbar: um ein Hindernis herum.",
+      prompt: "Wir haben den Stau großräumig ___. Es ist ratsam, die Baustelle zu ___.",
+      answers: ["umfahren", "umfahren"],
+    },
+    {
+      type: "mc",
+      prompt: "Sie ___ den Roman ins Englische.",
+      options: ["setzt … über", "übersetzt", "übersetzt … über", "setzt über"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Trennbar: ans andere Ufer bringen.",
+      prompt: "Die Fähre ___ die Reisenden in zehn Minuten ___.",
+      answers: ["setzt", "über"],
+    },
+    {
+      type: "mc",
+      prompt: "Ich habe seinen Trick sofort ___.",
+      options: ["durchgeschaut", "durchschaut", "gedurchschaut", "durchzuschauen"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie das Partizip II.",
+      prompt: "Man hat mich bei der Beförderung ___ (übergehen). Wir sind dann zum nächsten Punkt ___ (übergehen).",
+      answers: ["übergangen", "übergegangen"],
+    },
+    {
+      type: "mc",
+      prompt: "Können Sie die Frage bitte ___?",
+      options: ["wiederholen", "wieder holen", "wiedergeholt", "wiederzuholen"],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie den zu-Infinitiv.",
+      prompt: "Es ist ratsam, früh ___ (einchecken). Er versucht, das Verbot ___ (umgehen, untrennbar).",
+      answers: ["einzuchecken", "zu umgehen"],
+    },
+    {
+      type: "match",
+      instr: "Ordnen Sie die Bedeutungen zu.",
+      pairs: [
+        ["ausfallen", "nicht stattfinden"],
+        ["umsteigen", "das Verkehrsmittel wechseln"],
+        ["nachzahlen", "später den Rest bezahlen"],
+        ["einreisen", "in ein Land kommen"],
+        ["unterstellen (untrennbar)", "jemandem etwas Negatives vorwerfen"],
+        ["sich unterstellen", "Schutz vor Regen suchen"],
+      ],
+    },
+    {
+      type: "mc",
+      prompt: "Wegen der Verspätung habe ich den Anschluss ___.",
+      options: ["verpasst", "versäumt gehabt", "verfehlt gegangen", "vermisst"],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie die Kollokation.",
+      prompt: "Jeden Morgen ___ ich eine halbe Stunde im Stau. Der Ausbau der Radwege ist ins ___ geraten.",
+      answers: ["stehe", "Stocken"],
+    },
+    {
+      type: "mc",
+      prompt: "Wie geht man mit Verspätungen am besten ___?",
+      options: ["um", "über", "durch", "unter"],
+      answer: 0,
+    },
+    {
+      type: "order",
+      words: ["Immer", "mehr", "Pendler", "steigen", "vom", "Auto", "aufs", "Fahrrad", "um."],
+    },
+    {
+      type: "fill",
+      instr: "Trennbar oder untrennbar? Ergänzen Sie im Präsens.",
+      prompt: "Ein Gerücht ___ im Büro ___. Wir ___ uns stundenlang über Reisen.",
+      answers: ["geht", "um", "unterhalten"],
+    },
+    {
+      type: "mc",
+      prompt: "Was ist die »Verkehrswende«?",
+      options: [
+        "Eine Umleitung wegen einer Baustelle.",
+        "Der Umbau des Verkehrs hin zu nachhaltigen Verkehrsmitteln.",
+        "Eine Kreuzung mit Kreisverkehr.",
+        "Der Wechsel vom Sommer- zum Winterfahrplan.",
+      ],
+      answer: 1,
+    },
+    {
+      type: "listen",
+      instr: "Radioreportage. Hören Sie den Beitrag und beantworten Sie die Fragen.",
+      intro: "Eine Reportage aus der Sendung »Unterwegs« über eine Pendlerin zwischen Land und Stadt.",
+      lines: [
+        {
+          s: "Reporter",
+          t: "Es ist halb sechs Uhr morgens in einem Dorf im Westerwald. Miriam Schäfer schließt ihr Fahrrad an und wartet auf den Bus. Seit einem Jahr pendelt sie ohne Auto zu ihrer Arbeit in Koblenz, fünfundvierzig Kilometer entfernt. Ein Experiment, wie sie sagt.",
+        },
+        {
+          s: "Miriam Schäfer",
+          t: "Ich hatte mir vorgenommen, ein Jahr lang auf das Auto zu verzichten. Aus Überzeugung, aber auch aus Neugier. Ich wollte wissen, ob die Verkehrswende auf dem Land wirklich so unmöglich ist, wie alle sagen.",
+        },
+        {
+          s: "Reporter",
+          t: "Der Bus kommt pünktlich. Nach zwanzig Minuten steigt Frau Schäfer in den Regionalzug um. Heute klappt alles. Aber das ist nicht immer so.",
+        },
+        {
+          s: "Miriam Schäfer",
+          t: "Im Winter ist der Zug mehrmals ausgefallen, und der nächste Bus fährt erst zwei Stunden später. Einmal habe ich den Anschluss verpasst und musste ein Taxi nehmen. Das hat mich fünfzig Euro gekostet. Inzwischen weiß ich, wie man eine Entschädigung beantragt. Die Fahrgastrechte sind gar nicht so schlecht, man muss sie nur kennen.",
+        },
+        {
+          s: "Reporter",
+          t: "Was ist ihr Fazit nach einem Jahr?",
+        },
+        {
+          s: "Miriam Schäfer",
+          t: "Gemischt. Ich brauche pro Strecke etwa zwanzig Minuten länger als mit dem Auto. Dafür stehe ich nie im Stau, kann im Zug lesen oder arbeiten und spare im Monat rund dreihundert Euro. Aber ich habe einen großen Vorteil: Mein Arbeitgeber erlaubt mir, flexibel anzufangen. Wer Schicht arbeitet oder Kinder zur Kita bringen muss, kann das so nicht machen. Für viele Menschen hier ist das Auto keine Bequemlichkeit, sondern eine Notwendigkeit.",
+        },
+        {
+          s: "Reporter",
+          t: "Der Landkreis will das ändern. Ab nächstem Jahr soll ein Rufbus die Dörfer stündlich mit dem Bahnhof verbinden, auch abends. Ob das Geld dafür reicht, ist allerdings unklar, denn die Finanzierung ist bisher nur für zwei Jahre gesichert. Frau Schäfer jedenfalls will weitermachen. Ihr Auto hat sie inzwischen verkauft, und vermisst hat sie es bisher nicht.",
+        },
+      ],
+      questions: [
+        {
+          q: "Warum hat Frau Schäfer auf das Auto verzichtet?",
+          options: [
+            "Weil ihr Auto kaputt war.",
+            "Aus Überzeugung und aus Neugier.",
+            "Weil ihr Arbeitgeber es verlangt.",
+            "Weil Benzin zu teuer ist.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was passierte, als sie den Anschluss verpasst hatte?",
+          options: [
+            "Sie ist zu Hause geblieben.",
+            "Sie hat ein Taxi genommen.",
+            "Sie ist getrampt.",
+            "Ein Kollege hat sie abgeholt.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was sagt sie über die Fahrgastrechte?",
+          options: [
+            "Sie sind nutzlos.",
+            "Sie sind nicht so schlecht, man muss sie nur kennen.",
+            "Sie gelten nur im Fernverkehr.",
+            "Sie wurden abgeschafft.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Wie viel Zeit braucht sie pro Strecke im Vergleich zum Auto?",
+          options: ["Gleich viel.", "Etwa zwanzig Minuten mehr.", "Eine Stunde mehr.", "Weniger."],
+          answer: 1,
+        },
+        {
+          q: "Welchen Vorteil hat Frau Schäfer, den viele andere nicht haben?",
+          options: [
+            "Sie wohnt direkt am Bahnhof.",
+            "Sie kann flexibel mit der Arbeit anfangen.",
+            "Sie bekommt ein Jobticket geschenkt.",
+            "Sie arbeitet nur zweimal pro Woche.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was plant der Landkreis?",
+          options: [
+            "Eine neue Autobahn.",
+            "Einen stündlichen Rufbus zwischen Dörfern und Bahnhof.",
+            "Kostenlose Taxis.",
+            "Die Stilllegung der Bahnstrecke.",
+          ],
+          answer: 1,
+        },
+      ],
+    },
+    {
+      type: "dictation",
+      text: "Wegen einer Baustelle mussten wir den Ort umfahren und haben dadurch den letzten Anschluss verpasst.",
+    },
+  ],
+};
+
+export default lesson;

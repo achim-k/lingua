@@ -1,0 +1,362 @@
+import type { Lesson } from "../../../types.ts";
+
+const lesson: Lesson = {
+  id: 15,
+  title: "Angesichts der Geschichte",
+  grammar: "Genitiv und Genitivpräpositionen",
+  theme: "Geschichte und Erinnerungskultur",
+  slides: [
+    {
+      title: "Lektion 15: Angesichts der Geschichte",
+      html: "<p>Im Alltag wird der Genitiv oft durch <i>von</i> + Dativ ersetzt. In geschriebenen Texten auf C1-Niveau ist er aber unverzichtbar. In dieser Lektion geht es um:</p><ul><li>die Formen des Genitivs, auch bei Adjektiven und n-Deklination</li><li>Genitivattribut oder <i>von</i> + Dativ?</li><li>Genitivpräpositionen: <i>angesichts, anstelle, aufgrund, außerhalb, hinsichtlich …</i></li><li>Verben und Adjektive mit Genitiv: <i>gedenken, bedürfen, bewusst</i></li></ul><div class='tip'>Thema ist Geschichte und Erinnerungskultur: Gedenkstätten, Zeitzeugen und der Umgang mit der Vergangenheit.</div>",
+    },
+    {
+      title: "Die Formen",
+      html: "<div class='tbl'><table><thead><tr><th></th><th>maskulin</th><th>neutral</th><th>feminin</th><th>Plural</th></tr></thead><tbody><tr><td>bestimmt</td><td>des alten Hauses<br>des jungen Mannes</td><td>des alten Hauses</td><td>der alten Stadt</td><td>der alten Städte</td></tr><tr><td>ohne Artikel</td><td>alten Weines</td><td>frischen Wassers</td><td>großer Not</td><td>alter Städte</td></tr></tbody></table></div><ul><li>Maskulin und neutral: Nomen auf <b>-(e)s</b>. Einsilbige meist <b>-es</b>: <i>des Krieges, des Volkes</i>.</li><li>n-Deklination: <b>-(e)n</b>: <i>des Zeugen, des Präsidenten, des Menschen</i>.</li><li>Ausnahmen: <i>des Namens, des Gedankens, des Herzens</i>.</li></ul><div class='ex'><p><span class='pt' data-say>das Ende des Zweiten Weltkriegs</span></p><p><span class='pt' data-say>die Erinnerungen eines Zeitzeugen</span></p></div>",
+    },
+    {
+      title: "Genitiv oder von + Dativ?",
+      html: "<p><b>von</b> + Dativ ist korrekt und nötig, wenn kein Artikel oder Adjektiv den Kasus zeigt:</p><div class='ex'><p><span class='pt' data-say>der Bau von Denkmälern</span> (nicht: <i>der Bau Denkmäler</i>)</p><p><span class='pt' data-say>die Geschichte von Berlin</span> oder <span class='pt' data-say>die Geschichte Berlins</span></p></div><p>Mit Artikel ist der Genitiv im Schriftlichen Standard:</p><div class='ex'><p><span class='pt' data-say>die Opfer des Regimes</span> (besser als <i>die Opfer von dem Regime</i>)</p></div><div class='tip'>Eigennamen stehen im Genitiv oft vorn: <i>Goethes Werke, Deutschlands Geschichte</i>.</div>",
+    },
+    {
+      title: "Genitivpräpositionen",
+      html: "<div class='tbl'><table><thead><tr><th>Bedeutung</th><th>Präpositionen</th></tr></thead><tbody><tr><td>Grund</td><td>aufgrund, wegen, infolge, angesichts</td></tr><tr><td>Gegensatz</td><td>trotz, ungeachtet</td></tr><tr><td>Ersatz</td><td>(an)statt, anstelle</td></tr><tr><td>Ort</td><td>außerhalb, innerhalb, oberhalb, unterhalb, jenseits, diesseits</td></tr><tr><td>Zeit</td><td>während, innerhalb, außerhalb</td></tr><tr><td>Bezug</td><td>hinsichtlich, bezüglich; aber: im Hinblick auf (+ Akk.)</td></tr><tr><td>Mittel / Urheber</td><td>mithilfe, mittels, seitens</td></tr></tbody></table></div><div class='ex'><p><span class='pt' data-say>Angesichts der Geschichte trägt Deutschland eine besondere Verantwortung.</span></p><p><span class='pt' data-say>Seitens der Regierung gab es keine Stellungnahme.</span></p></div>",
+    },
+    {
+      title: "Verben und Adjektive mit Genitiv",
+      html: "<p>Wenige Verben verlangen den Genitiv. Sie sind gehoben, aber in Reden und Nachrichten häufig:</p><div class='ex'><p><span class='pt' data-say>Wir gedenken der Opfer.</span></p><p><span class='pt' data-say>Die Gedenkstätte bedarf dringend einer Sanierung.</span></p><p><span class='pt' data-say>Er wurde des Diebstahls beschuldigt.</span></p><p><span class='pt' data-say>Sie ist sich ihrer Verantwortung bewusst.</span></p></div><div class='tip'>Weitere: <i>sich einer Sache erinnern</i> (gehoben für <i>sich an etwas erinnern</i>), <i>einer Sache würdig sein</i>, <i>sich einer Sache schämen</i>.</div>",
+    },
+    {
+      title: "Register",
+      html: "<ul><li><b>wegen</b> + Dativ (<i>wegen dem Regen</i>) ist umgangssprachlich verbreitet, gilt im Schriftlichen aber als falsch.</li><li>Ketten von Genitiven vermeiden: <i>die Aufarbeitung der Geschichte der Stadt der Nachkriegszeit</i>.</li><li><b>seitens, mittels, bezüglich</b> klingen nach Amtsdeutsch. In Essays besser: <i>von, mit, zu</i>.</li><li>In Reden: <i>Wir gedenken heute der Opfer …</i> ist eine feste, würdevolle Formel.</li></ul>",
+    },
+  ],
+  vocab: [
+    { group: "Geschichte und Erinnerung", term: "die Erinnerungskultur", gloss: "culture of remembrance" },
+    { group: "Geschichte und Erinnerung", term: "die Gedenkstätte", gloss: "memorial site" },
+    { group: "Geschichte und Erinnerung", term: "das Denkmal", gloss: "monument" },
+    { group: "Geschichte und Erinnerung", term: "der Zeitzeuge / die Zeitzeugin", gloss: "contemporary witness" },
+    { group: "Geschichte und Erinnerung", term: "die Aufarbeitung", gloss: "coming to terms with, reappraisal" },
+    {
+      group: "Geschichte und Erinnerung",
+      term: "die Vergangenheitsbewältigung",
+      gloss: "coming to terms with the past",
+    },
+    { group: "Geschichte und Erinnerung", term: "das Opfer", gloss: "victim" },
+    { group: "Geschichte und Erinnerung", term: "der Täter", gloss: "perpetrator" },
+    { group: "Geschichte und Erinnerung", term: "die Wiedervereinigung", gloss: "reunification" },
+    { group: "Geschichte und Erinnerung", term: "die Diktatur", gloss: "dictatorship" },
+    { group: "Geschichte und Erinnerung", term: "der Widerstand", gloss: "resistance" },
+    { group: "Geschichte und Erinnerung", term: "der Stolperstein", gloss: "'stumbling stone' (memorial plaque)" },
+    { group: "Geschichte und Erinnerung", term: "das Archiv", gloss: "archive" },
+    { group: "Geschichte und Erinnerung", term: "die Epoche", gloss: "era, epoch" },
+    {
+      group: "Kollokationen",
+      term: "der Opfer gedenken",
+      gloss: "to commemorate the victims",
+      example: "Am 27. Januar gedenkt der Bundestag der Opfer des Nationalsozialismus.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Verantwortung übernehmen",
+      gloss: "to take responsibility",
+      example: "Die Firma hat erst spät Verantwortung für ihre Vergangenheit übernommen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "die Erinnerung wachhalten",
+      gloss: "to keep the memory alive",
+      example: "Zeitzeugen helfen, die Erinnerung wachzuhalten.",
+    },
+    {
+      group: "Kollokationen",
+      term: "in Vergessenheit geraten",
+      gloss: "to fall into oblivion",
+      example: "Viele Geschichten des Widerstands sind in Vergessenheit geraten.",
+    },
+    {
+      group: "Kollokationen",
+      term: "ein Denkmal errichten",
+      gloss: "to erect a monument",
+      example: "Für die Opfer wurde 2005 ein Denkmal errichtet.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Lehren ziehen aus",
+      gloss: "to learn lessons from (+ Dat.)",
+      example: "Welche Lehren ziehen wir aus der Geschichte?",
+    },
+    {
+      group: "Kollokationen",
+      term: "einen Schlussstrich ziehen",
+      gloss: "to draw a line under something",
+      example: "Viele lehnen es ab, einen Schlussstrich unter die Vergangenheit zu ziehen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Zeugnis ablegen von",
+      gloss: "to bear witness to (+ Dat.)",
+      example: "Die Briefe legen Zeugnis von großem Mut ab.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "gedenken",
+      gloss: "to commemorate (+ Gen.)",
+      example: "Wir gedenken der Toten.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "bedürfen",
+      gloss: "to require (+ Gen., gehoben)",
+      example: "Das Thema bedarf einer gründlichen Aufarbeitung.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "jemanden einer Sache beschuldigen",
+      gloss: "to accuse someone of something",
+      example: "Er wurde des Verrats beschuldigt.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "sich einer Sache bewusst sein",
+      gloss: "to be aware of something",
+      example: "Wir sind uns unserer Verantwortung bewusst.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "sich einer Sache schämen",
+      gloss: "to be ashamed of something (gehoben)",
+      example: "Er schämte sich seines Schweigens.",
+    },
+    {
+      group: "Genitiv-Verben und -Adjektive",
+      term: "einer Sache würdig sein",
+      gloss: "to be worthy of something",
+      example: "Die Feier war des Anlasses würdig.",
+    },
+    { group: "Genitivpräpositionen", term: "angesichts", gloss: "in view of" },
+    { group: "Genitivpräpositionen", term: "anstelle", gloss: "instead of" },
+    { group: "Genitivpräpositionen", term: "außerhalb", gloss: "outside (of)" },
+    { group: "Genitivpräpositionen", term: "innerhalb", gloss: "within, inside" },
+    { group: "Genitivpräpositionen", term: "hinsichtlich", gloss: "with regard to" },
+    { group: "Genitivpräpositionen", term: "seitens", gloss: "on the part of" },
+    { group: "Genitivpräpositionen", term: "mithilfe", gloss: "with the help of" },
+    { group: "Genitivpräpositionen", term: "jenseits", gloss: "beyond, on the other side of" },
+    { group: "Register", term: "die Nachkriegszeit", gloss: "post-war period" },
+    { group: "Register", term: "geschichtsvergessen", gloss: "oblivious of history" },
+    { group: "Register", term: "die Mahnung", gloss: "admonition, warning" },
+    { group: "Register", term: "zeitgeschichtlich", gloss: "relating to contemporary history" },
+  ],
+  exercises: [
+    {
+      type: "mc",
+      prompt: "das Ende ___ Zweiten Weltkriegs",
+      options: ["der", "des", "dem", "den"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie die Genitivendungen.",
+      prompt: "die Erinnerungen ein___ Zeitzeuge___ / die Rede d___ Präsident___",
+      answers: ["es", "n", "es", "en"],
+      explain: "<i>Zeuge</i> und <i>Präsident</i> gehören zur n-Deklination: kein -s, sondern -(e)n.",
+    },
+    {
+      type: "mc",
+      prompt: "Welche Form ist korrekt?",
+      options: ["der Bau Denkmäler", "der Bau von Denkmälern", "der Bau der Denkmäler von", "der Bau Denkmälers"],
+      answer: 1,
+      explain: "Ohne Artikel oder Adjektiv zeigt nichts den Genitiv. Dann ist <b>von</b> + Dativ nötig.",
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie den Artikel im Genitiv.",
+      prompt: "Am 27. Januar gedenkt der Bundestag ___ Opfer ___ Nationalsozialismus.",
+      answers: ["der", "des"],
+    },
+    {
+      type: "mc",
+      prompt: "___ der historischen Verantwortung lehnt die Regierung einen Schlussstrich ab.",
+      options: ["Angesichts", "Anstelle", "Jenseits", "Mittels"],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Ersetzen Sie den Nebensatz durch eine Genitivpräposition.",
+      prompt: "Die Regierung hat sich nicht geäußert. → ___ der Regierung gab es keine Stellungnahme.",
+      answers: [["Seitens", "Vonseiten"]],
+    },
+    {
+      type: "mc",
+      prompt: "Das Thema bedarf ___.",
+      options: [
+        "einer gründlichen Aufarbeitung",
+        "eine gründliche Aufarbeitung",
+        "einer gründlicher Aufarbeitung",
+        "von gründlicher Aufarbeitung",
+      ],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie das Reflexivpronomen und den Artikel.",
+      prompt: "Wir sind ___ ___ Verantwortung bewusst.",
+      answers: ["uns", "unserer"],
+    },
+    {
+      type: "match",
+      instr: "Ordnen Sie die Kollokationen zu.",
+      pairs: [
+        ["die Erinnerung", "wachhalten"],
+        ["in Vergessenheit", "geraten"],
+        ["ein Denkmal", "errichten"],
+        ["einen Schlussstrich", "ziehen"],
+        ["Verantwortung", "übernehmen"],
+        ["Zeugnis", "ablegen"],
+      ],
+    },
+    {
+      type: "mc",
+      prompt: "Welcher Satz ist im Schriftlichen korrekt?",
+      options: [
+        "Wegen dem Regen wurde die Gedenkfeier verlegt.",
+        "Wegen des Regens wurde die Gedenkfeier verlegt.",
+        "Wegen den Regen wurde die Gedenkfeier verlegt.",
+        "Wegen der Regen wurde die Gedenkfeier verlegt.",
+      ],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie die Präposition.",
+      prompt: "Die Gedenkstätte liegt ___ der Stadt. Die Ausstellung muss ___ eines Jahres fertig sein.",
+      answers: ["außerhalb", "innerhalb"],
+    },
+    {
+      type: "mc",
+      prompt: "Er wurde ___ beschuldigt.",
+      options: ["des Verrats", "dem Verrat", "den Verrat", "für den Verrat"],
+      answer: 0,
+    },
+    {
+      type: "order",
+      words: ["Viele", "Geschichten", "des", "Widerstands", "sind", "in", "Vergessenheit", "geraten."],
+    },
+    {
+      type: "fill",
+      instr: "Formen Sie mit Genitiv um.",
+      prompt: "die Geschichte von Berlin → ___ Geschichte / die Werke von Goethe → ___ Werke",
+      answers: ["Berlins", "Goethes"],
+    },
+    {
+      type: "mc",
+      prompt: "Was ist ein »Stolperstein«?",
+      options: [
+        "Ein Hindernis auf dem Weg zur Wiedervereinigung.",
+        "Eine kleine Gedenktafel im Gehweg vor dem letzten Wohnort eines Opfers.",
+        "Ein Grenzstein an der ehemaligen innerdeutschen Grenze.",
+        "Ein Denkmal für Soldaten.",
+      ],
+      answer: 1,
+    },
+    {
+      type: "listen",
+      instr: "Radiofeature. Hören Sie den Beitrag und beantworten Sie die Fragen.",
+      intro: "Ein Feature aus der Reihe »Zeitgeschichte« über Erinnerungskultur, wenn die letzten Zeitzeugen sterben.",
+      lines: [
+        {
+          s: "Sprecherin",
+          t: "Jahrzehntelang kamen sie in die Schulen: Männer und Frauen, die die Verfolgung durch die Nationalsozialisten überlebt hatten und davon erzählten. Ihre Berichte haben Generationen von Schülerinnen und Schülern geprägt. Doch die letzten Zeitzeugen sind heute über neunzig Jahre alt. Angesichts dieser Entwicklung stellt sich eine dringende Frage: Wie lässt sich die Erinnerung wachhalten, wenn niemand mehr aus eigener Erfahrung berichten kann?",
+        },
+        {
+          s: "Dr. Martin Albers, Leiter einer Gedenkstätte",
+          t: "Wir haben schon vor zehn Jahren begonnen, uns darauf vorzubereiten. Mithilfe von Videointerviews haben wir die Geschichten von über zweihundert Überlebenden aufgezeichnet. Inzwischen gibt es sogar interaktive Projekte, bei denen Jugendliche einer aufgezeichneten Zeitzeugin Fragen stellen können, und das System spielt die passende Antwort ab.",
+        },
+        {
+          s: "Sprecherin",
+          t: "Nicht alle sind von dieser Technik überzeugt. Kritiker befürchten, dass die persönliche Begegnung durch nichts zu ersetzen ist.",
+        },
+        {
+          s: "Hannah Weiß, Lehrerin",
+          t: "Ich habe mit meiner Klasse vor Jahren einen Überlebenden getroffen. Die Stille im Raum, als er von seiner Mutter erzählte, werde ich nie vergessen. Ein Bildschirm kann das nicht leisten. Trotzdem bin ich dankbar für die Aufnahmen. Anstelle der Begegnung arbeiten wir jetzt mehr mit Orten: Wir suchen Stolpersteine in unserem Viertel und recherchieren im Stadtarchiv, wer dort gewohnt hat.",
+        },
+        {
+          s: "Dr. Martin Albers",
+          t: "Genau das ist der Weg. Erinnerung bedarf konkreter Orte und Namen. Hinsichtlich der Zahlen machen wir uns übrigens keine Sorgen: Die Besucherzahlen der Gedenkstätten steigen. Sorgen macht uns eher, dass in Umfragen ein wachsender Teil der Bevölkerung einen Schlussstrich fordert. Viele sagen, sie hätten mit dieser Zeit nichts mehr zu tun. Das stimmt in einem Sinn: Schuld wird nicht vererbt. Aber Verantwortung schon, nämlich die Verantwortung dafür, dass so etwas nie wieder geschieht.",
+        },
+        {
+          s: "Sprecherin",
+          t: "Einig sind sich beide in einem Punkt: Die Aufarbeitung der Geschichte ist nicht abgeschlossen. Jede Generation muss ihre eigenen Fragen stellen und ihre eigenen Lehren ziehen.",
+        },
+      ],
+      questions: [
+        {
+          q: "Welches Problem beschreibt der Beitrag?",
+          options: [
+            "Gedenkstätten werden geschlossen.",
+            "Die letzten Zeitzeugen sind sehr alt und werden bald nicht mehr berichten können.",
+            "Schulen haben kein Interesse mehr an Geschichte.",
+            "Die Archive werden digitalisiert.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was hat die Gedenkstätte vor zehn Jahren begonnen?",
+          options: [
+            "Ein neues Museum zu bauen.",
+            "Videointerviews mit Überlebenden aufzuzeichnen.",
+            "Stolpersteine zu verlegen.",
+            "Schulbücher zu schreiben.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was kann ein Bildschirm laut der Lehrerin nicht leisten?",
+          options: [
+            "Historische Fakten zu vermitteln.",
+            "Die Wirkung einer persönlichen Begegnung zu ersetzen.",
+            "Fragen der Schüler zu beantworten.",
+            "Das Interesse der Schüler zu wecken.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Womit arbeitet die Lehrerin jetzt mehr?",
+          options: [
+            "Mit Filmen und Romanen.",
+            "Mit Orten: Stolpersteinen und dem Stadtarchiv.",
+            "Mit Gesprächen mit den Großeltern.",
+            "Mit Reisen ins Ausland.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was bereitet Dr. Albers Sorgen?",
+          options: [
+            "Sinkende Besucherzahlen.",
+            "Fehlende Gelder für die Gedenkstätte.",
+            "Dass immer mehr Menschen einen Schlussstrich fordern.",
+            "Dass die Technik zu teuer ist.",
+          ],
+          answer: 2,
+        },
+        {
+          q: "Worin sind sich beide einig?",
+          options: [
+            "Dass Technik die Zeitzeugen ersetzen kann.",
+            "Dass die Aufarbeitung der Geschichte nicht abgeschlossen ist.",
+            "Dass Schulen mehr Geschichtsunterricht brauchen.",
+            "Dass Gedenkstätten modernisiert werden müssen.",
+          ],
+          answer: 1,
+        },
+      ],
+    },
+    {
+      type: "dictation",
+      text: "Angesichts der historischen Verantwortung bedarf die Erinnerung an die Opfer konkreter Orte und Namen.",
+    },
+  ],
+};
+
+export default lesson;

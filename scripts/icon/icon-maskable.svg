@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Lingua</title>
+  <rect width="512" height="512" fill="#155e63"/>
+  <g transform="translate(66.6 56.2) scale(0.74)">
+  <!-- back bubble (German, yellow), tail to the bottom right -->
+  <path d="M244 92 H388 A52 52 0 0 1 440 144 V246 A52 52 0 0 1 388 298 H384 L410 352 L332 298 H244
+           A52 52 0 0 1 192 246 V144 A52 52 0 0 1 244 92 Z" fill="#ffcc29"/>
+  <text x="316" y="236" font-family="DejaVu Sans" font-weight="bold" font-size="150"
+        text-anchor="middle" fill="#155e63">ä</text>
+  <!-- front bubble (Portuguese, white), tail to the bottom left, with a teal gap around it -->
+  <path d="M124 206 H272 A54 54 0 0 1 326 260 V364 A54 54 0 0 1 272 418 H186 L104 470 L128 418 H124
+           A54 54 0 0 1 70 364 V260 A54 54 0 0 1 124 206 Z" fill="#ffffff" stroke="#155e63"
+        stroke-width="16" stroke-linejoin="round" paint-order="stroke"/>
+  <text x="198" y="372" font-family="DejaVu Sans" font-weight="bold" font-size="150"
+        text-anchor="middle" fill="#155e63">ã</text>
+</g>
+</svg>

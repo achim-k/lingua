@@ -1,0 +1,366 @@
+import type { Lesson } from "../../../types.ts";
+
+const lesson: Lesson = {
+  id: 16,
+  title: "Wie es heißt …",
+  grammar: "Konjunktiv I",
+  theme: "Nachrichten und Journalismus",
+  slides: [
+    {
+      title: "Lektion 16: Wie es heißt …",
+      html: "<p>In Nachrichten, Berichten und Protokollen gibt man fremde Aussagen wieder, ohne sie sich zu eigen zu machen. Dafür gibt es den <b>Konjunktiv I</b>. In dieser Lektion geht es um:</p><ul><li>die Formen des Konjunktivs I</li><li>Ersatzformen mit Konjunktiv II und <i>würde</i></li><li>Gegenwart, Vergangenheit und Zukunft in der indirekten Rede</li><li>indirekte Fragen und Aufforderungen</li></ul><div class='tip'>Thema sind Nachrichten und Journalismus: Quellen, Fakten und Glaubwürdigkeit.</div>",
+    },
+    {
+      title: "Die Formen",
+      html: "<p>Konjunktiv I = Infinitivstamm + <b>-e, -est, -e, -en, -et, -en</b>.</p><div class='tbl'><table><thead><tr><th></th><th>haben</th><th>können</th><th>sein</th></tr></thead><tbody><tr><td>ich</td><td>habe</td><td>könne</td><td>sei</td></tr><tr><td>du</td><td>habest</td><td>könnest</td><td>sei(e)st</td></tr><tr><td>er/sie/es</td><td><b>habe</b></td><td><b>könne</b></td><td><b>sei</b></td></tr><tr><td>wir</td><td>haben</td><td>können</td><td>seien</td></tr><tr><td>ihr</td><td>habet</td><td>könnet</td><td>seiet</td></tr><tr><td>sie/Sie</td><td>haben</td><td>können</td><td>seien</td></tr></tbody></table></div><div class='tip'>In der Praxis brauchen Sie vor allem die <b>3. Person Singular</b>: <i>er habe, sie könne, es gebe, man wisse</i>. <i>sein</i> ist in allen Personen eindeutig.</div>",
+    },
+    {
+      title: "Ersatzformen",
+      html: "<p>Wenn der Konjunktiv I gleich aussieht wie der Indikativ, nimmt man den <b>Konjunktiv II</b>. Ist auch der nicht eindeutig, nimmt man <b>würde</b> + Infinitiv.</p><div class='ex'><p><span class='pt' data-say>Die Experten sagen, sie haben keine Zeit.</span> → Indikativ! → <span class='pt' data-say>Die Experten sagen, sie hätten keine Zeit.</span></p><p><span class='pt' data-say>Die Bürger sagen, sie arbeiten zu viel.</span> → Konj. II <i>arbeiteten</i> = Präteritum → <span class='pt' data-say>Die Bürger sagen, sie würden zu viel arbeiten.</span></p></div><div class='tip'>Faustregel: 3. Person Singular → Konjunktiv I. Plural und <i>ich</i> → meist Konjunktiv II.</div>",
+    },
+    {
+      title: "Zeiten in der indirekten Rede",
+      html: "<div class='tbl'><table><thead><tr><th>direkte Rede</th><th>indirekte Rede</th></tr></thead><tbody><tr><td>»Ich komme.«</td><td>Er sagt, er <b>komme</b>.</td></tr><tr><td>»Ich kam / bin gekommen / war gekommen.«</td><td>Er sagt, er <b>sei gekommen</b>.</td></tr><tr><td>»Ich habe es gewusst.«</td><td>Er sagt, er <b>habe</b> es <b>gewusst</b>.</td></tr><tr><td>»Ich werde kommen.«</td><td>Er sagt, er <b>werde kommen</b>.</td></tr></tbody></table></div><p>Es gibt nur <b>eine</b> Vergangenheitsform: <i>habe/sei</i> + Partizip II.</p><div class='ex'><p><span class='pt' data-say>Die Ministerin erklärte, sie habe von dem Vorfall nichts gewusst.</span></p><p><span class='pt' data-say>Ein Sprecher sagte, der Zug sei bereits um acht Uhr abgefahren.</span></p></div>",
+    },
+    {
+      title: "Fragen und Aufforderungen",
+      html: "<p><b>Ja/Nein-Fragen</b> mit <i>ob</i>, W-Fragen mit dem Fragewort:</p><div class='ex'><p><span class='pt' data-say>Die Journalistin fragte, ob die Zahlen stimmten.</span></p><p><span class='pt' data-say>Er wollte wissen, warum die Regierung so spät reagiert habe.</span></p></div><p><b>Aufforderungen</b> mit <i>sollen</i> (Befehl) oder <i>mögen</i> (höfliche Bitte):</p><div class='ex'><p>»Warten Sie draußen!« → <span class='pt' data-say>Er sagte, ich solle draußen warten.</span></p><p>»Bitte rufen Sie zurück.« → <span class='pt' data-say>Sie bat, er möge zurückrufen.</span></p></div>",
+    },
+    {
+      title: "Pronomen und Orte anpassen",
+      html: "<p>Bei der Wiedergabe ändern sich auch Personen, Orte und Zeiten:</p><div class='ex'><p>»<i>Ich</i> bin <i>heute hier</i>, weil <i>mein</i> Team <i>mich</i> braucht.«</p><p>→ <span class='pt' data-say>Sie sagte, sie sei an diesem Tag dort, weil ihr Team sie brauche.</span></p></div><div class='tip'>Typische Änderungen: <i>heute → an diesem Tag</i>, <i>gestern → am Vortag</i>, <i>morgen → am nächsten Tag</i>, <i>hier → dort</i>.</div>",
+    },
+    {
+      title: "Wozu Konjunktiv I?",
+      html: "<p>Der Konjunktiv I zeigt: <b>Das ist eine fremde Aussage.</b> Die Journalistin übernimmt keine Verantwortung für ihren Wahrheitsgehalt.</p><div class='ex'><p><span class='pt' data-say>Der Sprecher sagte, die Firma habe alle Vorschriften eingehalten.</span> (neutral wiedergegeben)</p><p><span class='pt' data-say>Der Sprecher sagte, die Firma hat alle Vorschriften eingehalten.</span> (klingt, als teile die Autorin diese Ansicht)</p></div><div class='tip'>Im Gespräch verwendet man meist Indikativ oder Konjunktiv II. Der Konjunktiv I ist typisch für Nachrichten, Zeitungen und wissenschaftliche Texte.</div>",
+    },
+  ],
+  vocab: [
+    { group: "Nachrichten und Journalismus", term: "die Quelle", gloss: "source" },
+    { group: "Nachrichten und Journalismus", term: "die Glaubwürdigkeit", gloss: "credibility" },
+    { group: "Nachrichten und Journalismus", term: "die Berichterstattung", gloss: "reporting, coverage" },
+    { group: "Nachrichten und Journalismus", term: "die Schlagzeile", gloss: "headline" },
+    { group: "Nachrichten und Journalismus", term: "die Pressemitteilung", gloss: "press release" },
+    { group: "Nachrichten und Journalismus", term: "der Sprecher / die Sprecherin", gloss: "spokesperson" },
+    { group: "Nachrichten und Journalismus", term: "der Faktencheck", gloss: "fact check" },
+    { group: "Nachrichten und Journalismus", term: "die Falschmeldung", gloss: "false report, fake news" },
+    { group: "Nachrichten und Journalismus", term: "die Pressefreiheit", gloss: "freedom of the press" },
+    { group: "Nachrichten und Journalismus", term: "der Leitartikel", gloss: "editorial, leading article" },
+    { group: "Nachrichten und Journalismus", term: "die Redaktion", gloss: "editorial team / office" },
+    { group: "Nachrichten und Journalismus", term: "der öffentlich-rechtliche Rundfunk", gloss: "public broadcasting" },
+    {
+      group: "Kollokationen",
+      term: "eine Meldung verbreiten",
+      gloss: "to spread a report",
+      example: "Die Meldung wurde tausendfach in sozialen Netzwerken verbreitet.",
+    },
+    {
+      group: "Kollokationen",
+      term: "eine Quelle prüfen",
+      gloss: "to check a source",
+      example: "Jede Quelle muss vor der Veröffentlichung geprüft werden.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Stellung beziehen",
+      gloss: "to take a position",
+      example: "Die Zeitung bezieht in ihrem Leitartikel klar Stellung.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Vorwürfe zurückweisen",
+      gloss: "to reject allegations",
+      example: "Der Konzern wies die Vorwürfe entschieden zurück.",
+    },
+    {
+      group: "Kollokationen",
+      term: "eine Gegendarstellung veröffentlichen",
+      gloss: "to publish a correction / reply",
+      example: "Die Zeitung musste eine Gegendarstellung veröffentlichen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Schlagzeilen machen",
+      gloss: "to make headlines",
+      example: "Der Fall machte bundesweit Schlagzeilen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "ans Licht kommen",
+      gloss: "to come to light",
+      example: "Erst durch die Recherche kam der Skandal ans Licht.",
+    },
+    {
+      group: "Kollokationen",
+      term: "unter Berufung auf",
+      gloss: "citing (+ Akk.)",
+      example: "Unter Berufung auf Regierungskreise meldet die Agentur einen Rücktritt.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "behaupten",
+      gloss: "to claim",
+      example: "Er behauptet, er habe nichts gewusst.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "betonen",
+      gloss: "to emphasise",
+      example: "Sie betonte, die Daten seien sicher.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "einräumen",
+      gloss: "to admit, concede",
+      example: "Der Minister räumte ein, Fehler gemacht zu haben.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "bestreiten",
+      gloss: "to deny, dispute",
+      example: "Die Firma bestreitet, von den Mängeln gewusst zu haben.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "versichern",
+      gloss: "to assure",
+      example: "Die Bahn versicherte, der Schaden werde rasch behoben.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "ankündigen",
+      gloss: "to announce",
+      example: "Die Regierung kündigte an, sie werde das Gesetz überarbeiten.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "zufolge",
+      gloss: "according to (nachgestellt + Dat.)",
+      example: "Dem Bericht zufolge sind die Kosten gestiegen.",
+    },
+    {
+      group: "Redeeinleitende Verben",
+      term: "laut",
+      gloss: "according to (+ Dat. / Gen.)",
+      example: "Laut Polizei gab es keine Verletzten.",
+    },
+    { group: "Konjunktiv-I-Formen", term: "er sei", gloss: "he is (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "sie habe", gloss: "she has (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "es gebe", gloss: "there is (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "man wisse", gloss: "one knows (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "er werde", gloss: "he will (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "sie könne", gloss: "she can (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "er müsse", gloss: "he must (reported)" },
+    { group: "Konjunktiv-I-Formen", term: "sie solle", gloss: "she should (reported command)" },
+    { group: "Register", term: "die Lügenpresse", gloss: "'lying press' (polemical slur)" },
+    { group: "Register", term: "investigativ", gloss: "investigative" },
+    { group: "Register", term: "die Agenturmeldung", gloss: "wire report" },
+    { group: "Register", term: "aus gut unterrichteten Kreisen", gloss: "from well-informed sources" },
+  ],
+  exercises: [
+    {
+      type: "conj",
+      instr: "Bilden Sie den Konjunktiv I (3. Person Singular).",
+      verb: "sein, haben, geben, wissen, werden, müssen",
+      tense: "Konjunktiv I",
+      forms: {
+        "er (sein)": "sei",
+        "sie (haben)": "habe",
+        "es (geben)": "gebe",
+        "man (wissen)": "wisse",
+        "er (werden)": "werde",
+        "sie (müssen)": "müsse",
+      },
+    },
+    {
+      type: "mc",
+      prompt: "Der Sprecher sagte, die Firma ___ alle Vorschriften eingehalten.",
+      options: ["hat", "habe", "hätte gehabt", "haben"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Geben Sie die Aussage in indirekter Rede wieder.",
+      prompt: "»Ich bin nicht zuständig.« → Die Beamtin sagte, sie ___ nicht zuständig.",
+      answers: ["sei"],
+    },
+    {
+      type: "mc",
+      instr: "Ersatzform: Was ist korrekt?",
+      prompt: "»Wir haben keine Zeit.« → Die Experten sagten, sie ___ keine Zeit.",
+      options: ["haben", "habe", "hätten", "würden haben"],
+      answer: 2,
+      explain: "<i>sie haben</i> ist im Konjunktiv I gleich wie der Indikativ, deshalb Konjunktiv II: <b>hätten</b>.",
+    },
+    {
+      type: "fill",
+      instr: "Vergangenheit in der indirekten Rede.",
+      prompt: "»Ich wusste nichts davon.« → Die Ministerin erklärte, sie ___ nichts davon ___.",
+      answers: ["habe", "gewusst"],
+    },
+    {
+      type: "mc",
+      prompt: "»Der Zug fuhr um acht Uhr ab.« → Ein Sprecher sagte, der Zug ___ um acht Uhr abgefahren.",
+      options: ["habe", "sei", "wäre gewesen", "würde"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Indirekte Frage.",
+      prompt: "»Stimmen die Zahlen?« → Die Journalistin fragte, ___ die Zahlen ___.",
+      answers: ["ob", ["stimmten", "stimmen würden"]],
+    },
+    {
+      type: "mc",
+      prompt: "»Warten Sie draußen!« → Der Polizist sagte, ich ___ draußen warten.",
+      options: ["solle", "möge", "müsse", "würde"],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Passen Sie Pronomen und Zeitangabe an.",
+      prompt: "»Ich komme morgen.« → Er sagte, er ___ am ___ Tag.",
+      answers: ["komme", "nächsten"],
+    },
+    {
+      type: "match",
+      instr: "Ordnen Sie die redeeinleitenden Verben ihrer Bedeutung zu.",
+      pairs: [
+        ["einräumen", "etwas zugeben"],
+        ["bestreiten", "etwas für falsch erklären"],
+        ["versichern", "garantieren, dass etwas stimmt"],
+        ["betonen", "besonders hervorheben"],
+        ["ankündigen", "etwas für die Zukunft mitteilen"],
+        ["behaupten", "etwas ohne Beweis als wahr darstellen"],
+      ],
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie »laut« oder »zufolge«.",
+      prompt: "___ Polizei gab es keine Verletzten. Dem Bericht ___ sind die Kosten gestiegen.",
+      answers: ["Laut", "zufolge"],
+    },
+    {
+      type: "mc",
+      prompt: "Die Bürger sagen, sie ___ zu viel. (arbeiten)",
+      options: ["arbeiten", "arbeiteten", "würden arbeiten", "arbeite"],
+      answer: 2,
+      explain:
+        "<i>arbeiten</i> (Konj. I) = Indikativ, <i>arbeiteten</i> (Konj. II) = Präteritum. Deshalb <b>würden</b> + Infinitiv.",
+    },
+    {
+      type: "fill",
+      instr: "Zukunft in der indirekten Rede.",
+      prompt: "»Wir werden das Gesetz überarbeiten.« → Die Regierung kündigte an, sie ___ das Gesetz ___.",
+      answers: [["werde", "würde"], "überarbeiten"],
+      explain: "Bei <i>die Regierung</i> (Singular) passt <b>werde</b>.",
+    },
+    {
+      type: "order",
+      words: ["Der", "Konzern", "bestritt,", "von", "den", "Mängeln", "gewusst", "zu", "haben."],
+    },
+    {
+      type: "mc",
+      prompt: "Warum verwenden Nachrichten den Konjunktiv I?",
+      options: [
+        "Weil er höflicher ist.",
+        "Um zu zeigen, dass es eine fremde Aussage ist.",
+        "Weil er die Vergangenheit ausdrückt.",
+        "Um Zweifel an der Aussage auszudrücken.",
+      ],
+      answer: 1,
+      explain:
+        "Der Konjunktiv I ist neutral. Zweifel drückt eher der Konjunktiv II oder ein Verb wie <i>behaupten</i> aus.",
+    },
+    {
+      type: "listen",
+      instr: "Nachrichtensendung. Hören Sie die Meldungen und beantworten Sie die Fragen.",
+      intro: "Die Nachrichten um 18 Uhr.",
+      lines: [
+        {
+          s: "Nachrichtensprecher",
+          t: "Im Streit um die geplante Schließung des Chemiewerks in Lindenau hat der Betreiber erstmals Fehler eingeräumt. Ein Sprecher des Konzerns sagte am Nachmittag, man habe die Belegschaft zu spät über die Pläne informiert. Das bedauere man ausdrücklich. An der Entscheidung selbst halte der Konzern aber fest. Das Werk sei wegen der hohen Energiekosten nicht mehr wirtschaftlich zu betreiben.",
+        },
+        {
+          s: "Nachrichtensprecher",
+          t: "Die Gewerkschaft wies diese Darstellung zurück. Ihr Vorsitzender erklärte, das Werk habe noch im vergangenen Jahr Gewinn gemacht. Es gehe dem Konzern allein darum, die Produktion ins Ausland zu verlagern. Er forderte die Landesregierung auf, sie möge sich in die Verhandlungen einschalten. Der Wirtschaftsminister des Landes kündigte an, er werde sich in der kommenden Woche mit beiden Seiten treffen. Von der Schließung wären rund elfhundert Beschäftigte betroffen.",
+        },
+        {
+          s: "Nachrichtensprecher",
+          t: "Eine Meldung über angebliche Giftstoffe im Trinkwasser der Stadt Grünfeld hat sich als falsch herausgestellt. Die Nachricht war gestern in sozialen Netzwerken tausendfach verbreitet worden. Die Stadtwerke betonten, alle Messwerte lägen deutlich unter den Grenzwerten. Das Wasser könne bedenkenlos getrunken werden. Woher die Falschmeldung stamme, sei noch unklar. Die Polizei hat Ermittlungen aufgenommen.",
+        },
+        {
+          s: "Nachrichtensprecher",
+          t: "Die Pressefreiheit in Europa hat sich nach Einschätzung einer internationalen Journalistenorganisation weiter verschlechtert. In ihrem jährlichen Bericht heißt es, in mehreren Ländern würden Journalistinnen und Journalisten zunehmend unter Druck gesetzt, sowohl durch Regierungen als auch durch Drohungen im Netz. Deutschland liege im Vergleich zwar weiterhin im oberen Drittel, doch auch hier habe die Zahl der Angriffe auf Reporter bei Demonstrationen zugenommen. Die Organisation forderte, Medienschaffende besser zu schützen.",
+        },
+        {
+          s: "Nachrichtensprecher",
+          t: "Und zum Schluss das Wetter: Morgen bleibt es im Norden bewölkt, im Süden scheint häufig die Sonne bei Temperaturen bis zu zwanzig Grad. Am Wochenende soll es dem Deutschen Wetterdienst zufolge überall sommerlich warm werden.",
+        },
+      ],
+      questions: [
+        {
+          q: "Welchen Fehler räumt der Konzern ein?",
+          options: [
+            "Die Schließung sei falsch gewesen.",
+            "Man habe die Belegschaft zu spät informiert.",
+            "Man habe die Energiekosten falsch berechnet.",
+            "Man habe Gewinne verschwiegen.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Wie begründet der Konzern die Schließung?",
+          options: [
+            "Mit fehlenden Fachkräften.",
+            "Mit hohen Energiekosten.",
+            "Mit Umweltauflagen.",
+            "Mit sinkender Nachfrage.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was behauptet die Gewerkschaft?",
+          options: [
+            "Das Werk habe im vergangenen Jahr Gewinn gemacht.",
+            "Die Beschäftigten seien rechtzeitig informiert worden.",
+            "Die Energiekosten seien gesunken.",
+            "Die Landesregierung sei schuld.",
+          ],
+          answer: 0,
+        },
+        {
+          q: "Was hat der Wirtschaftsminister angekündigt?",
+          options: [
+            "Er werde das Werk kaufen.",
+            "Er werde sich mit beiden Seiten treffen.",
+            "Er werde Subventionen zahlen.",
+            "Er werde nichts unternehmen.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was ist über die Meldung zum Trinkwasser bekannt?",
+          options: [
+            "Sie hat sich als falsch herausgestellt.",
+            "Sie wurde von den Stadtwerken bestätigt.",
+            "Sie stammt von der Polizei.",
+            "Die Grenzwerte wurden leicht überschritten.",
+          ],
+          answer: 0,
+        },
+        {
+          q: "Wie wird das Wetter am Wochenende?",
+          options: ["Bewölkt im Norden.", "Regnerisch.", "Überall sommerlich warm.", "Kühl, bis zu zwanzig Grad."],
+          answer: 2,
+        },
+      ],
+    },
+    {
+      type: "dictation",
+      text: "Ein Sprecher des Konzerns räumte ein, man habe die Belegschaft zu spät über die Pläne informiert.",
+    },
+  ],
+};
+
+export default lesson;

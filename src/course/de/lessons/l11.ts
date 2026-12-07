@@ -1,0 +1,348 @@
+import type { Lesson } from "../../../types.ts";
+
+const lesson: Lesson = {
+  id: 11,
+  title: "Die Umsetzung der Reform",
+  grammar: "Nominalisierung",
+  theme: "Politik und Verwaltung",
+  slides: [
+    {
+      title: "Lektion 11: Die Umsetzung der Reform",
+      html: "<p>Behörden, Zeitungen und Wissenschaft schreiben im <b>Nominalstil</b>. Wer C1 erreichen will, muss ihn verstehen und selbst verwenden können. In dieser Lektion geht es um:</p><ul><li>Nomen aus Verben: <i>umsetzen → die Umsetzung</i></li><li>die wichtigsten Suffixe und ihr Genus</li><li>was aus Subjekt und Objekt wird: Genitiv und <i>durch</i></li><li>Nomen aus Adjektiven: <i>wirksam → die Wirksamkeit</i></li><li>Nominal- und Verbalstil im Vergleich</li></ul><div class='tip'>Thema ist Politik und Verwaltung: Gesetze, Ämter und Bürgerbeteiligung.</div>",
+    },
+    {
+      title: "Nomen aus Verben",
+      html: "<div class='tbl'><table><thead><tr><th>Bildung</th><th>Genus</th><th>Beispiel</th></tr></thead><tbody><tr><td>-ung</td><td>die</td><td>umsetzen → die Umsetzung</td></tr><tr><td>Infinitiv</td><td>das</td><td>wählen → das Wählen</td></tr><tr><td>Verbstamm</td><td>der (meist)</td><td>beschließen → der Beschluss</td></tr><tr><td>-e</td><td>die</td><td>helfen → die Hilfe</td></tr><tr><td>-(t)ion</td><td>die</td><td>reformieren → die Reform, regulieren → die Regulation</td></tr></tbody></table></div><div class='ex'><p><span class='pt' data-say>Der Beschluss des Stadtrats wurde einstimmig gefasst.</span></p><p><span class='pt' data-say>Die Umsetzung der Reform dauert länger als geplant.</span></p></div><div class='tip'>Viele Nomen müssen Sie einfach lernen: <i>entscheiden → die Entscheidung</i>, aber <i>abstimmen → die Abstimmung</i>, <i>vorschlagen → der Vorschlag</i>, <i>beantragen → der Antrag</i>.</div>",
+    },
+    {
+      title: "Was wird aus Subjekt und Objekt?",
+      html: "<p>Beim Nominalisieren wird das Verb zum Nomen. Die Ergänzungen ändern ihre Form:</p><ul><li>Akkusativobjekt → <b>Genitivattribut</b></li><li>Subjekt (bei transitiven Verben) → <b>durch</b> + Akkusativ</li><li>Subjekt (bei intransitiven Verben) → <b>Genitivattribut</b></li><li>Pronomen → <b>Possessivartikel</b></li></ul><div class='ex'><p><span class='pt' data-say>Die Regierung senkt die Steuern. → die Senkung der Steuern durch die Regierung</span></p><p><span class='pt' data-say>Die Preise steigen. → der Anstieg der Preise</span></p><p><span class='pt' data-say>Sie tritt zurück. → ihr Rücktritt</span></p></div>",
+    },
+    {
+      title: "Präpositionalobjekte und Adverbien",
+      html: "<p>Präpositionen bleiben oft erhalten, Adverbien werden zu <b>Adjektiven</b>.</p><div class='ex'><p><span class='pt' data-say>Man verzichtet auf neue Schulden. → der Verzicht auf neue Schulden</span></p><p><span class='pt' data-say>Das Gesetz wurde schnell verabschiedet. → die schnelle Verabschiedung des Gesetzes</span></p><p><span class='pt' data-say>Die Bürger beteiligen sich stärker. → die stärkere Beteiligung der Bürger</span></p></div><div class='tip'>Manche Präpositionen ändern sich: <i>sich interessieren für → das Interesse an</i>, <i>sich fürchten vor → die Furcht vor</i>.</div>",
+    },
+    {
+      title: "Nomen aus Adjektiven",
+      html: "<div class='tbl'><table><thead><tr><th>Suffix</th><th>Beispiel</th></tr></thead><tbody><tr><td>-heit</td><td>frei → die Freiheit, sicher → die Sicherheit</td></tr><tr><td>-keit</td><td>wirksam → die Wirksamkeit, öffentlich → die Öffentlichkeit</td></tr><tr><td>-igkeit</td><td>genau → die Genauigkeit</td></tr><tr><td>-e</td><td>stark → die Stärke, nah → die Nähe</td></tr><tr><td>-ität</td><td>stabil → die Stabilität</td></tr></tbody></table></div><div class='ex'><p><span class='pt' data-say>Die Wirksamkeit der Maßnahme ist umstritten.</span></p><p><span class='pt' data-say>Die Öffentlichkeit wurde erst spät informiert.</span></p></div>",
+    },
+    {
+      title: "Nominalstil oder Verbalstil?",
+      html: "<div class='ex'><p><b>Verbalstil:</b> <span class='pt' data-say>Nachdem der Bundestag das Gesetz beschlossen hatte, protestierten viele Verbände.</span></p><p><b>Nominalstil:</b> <span class='pt' data-say>Nach dem Beschluss des Gesetzes durch den Bundestag kam es zu Protesten zahlreicher Verbände.</span></p></div><ul><li>Nominalstil: kompakt, sachlich, typisch für Behörden, Berichte, Wissenschaft.</li><li>Verbalstil: lebendig, leichter verständlich, typisch für gesprochene Sprache und Reportagen.</li></ul><div class='tip'>Gute Texte mischen beides. Mehr als drei Genitive hintereinander (<i>die Prüfung der Umsetzung der Reform der Verwaltung</i>) gelten als schlechter Stil.</div>",
+    },
+    {
+      title: "Typische Verben im Nominalstil",
+      html: "<p>Nomen brauchen passende Verben. Diese Verbindungen sind im Amtsdeutsch häufig:</p><div class='ex'><p><span class='pt' data-say>einen Antrag stellen</span> · <span class='pt' data-say>eine Entscheidung treffen</span></p><p><span class='pt' data-say>einen Beschluss fassen</span> · <span class='pt' data-say>Maßnahmen ergreifen</span></p><p><span class='pt' data-say>eine Frist einhalten</span> · <span class='pt' data-say>Widerspruch einlegen</span></p></div><div class='tip'>Mehr zu diesen Funktionsverbgefügen in Lektion 14.</div>",
+    },
+  ],
+  vocab: [
+    { group: "Politik und Verwaltung", term: "die Behörde", gloss: "authority, public agency" },
+    { group: "Politik und Verwaltung", term: "die Verwaltung", gloss: "administration" },
+    { group: "Politik und Verwaltung", term: "der Bescheid", gloss: "official notice, decision" },
+    { group: "Politik und Verwaltung", term: "der Antrag", gloss: "application, motion" },
+    { group: "Politik und Verwaltung", term: "die Frist", gloss: "deadline, time limit" },
+    { group: "Politik und Verwaltung", term: "die Zuständigkeit", gloss: "responsibility, jurisdiction" },
+    { group: "Politik und Verwaltung", term: "der Gesetzentwurf", gloss: "draft bill" },
+    { group: "Politik und Verwaltung", term: "die Verabschiedung", gloss: "passing (of a law)" },
+    { group: "Politik und Verwaltung", term: "die Umsetzung", gloss: "implementation" },
+    { group: "Politik und Verwaltung", term: "die Bürgerbeteiligung", gloss: "citizen participation" },
+    { group: "Politik und Verwaltung", term: "der Stadtrat", gloss: "city council" },
+    { group: "Politik und Verwaltung", term: "der Haushalt", gloss: "budget (public)" },
+    { group: "Politik und Verwaltung", term: "die Bürokratie", gloss: "bureaucracy" },
+    { group: "Politik und Verwaltung", term: "die Digitalisierung", gloss: "digitalisation" },
+    {
+      group: "Kollokationen",
+      term: "einen Antrag stellen",
+      gloss: "to submit an application",
+      example: "Den Antrag können Sie inzwischen auch online stellen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "einen Beschluss fassen",
+      gloss: "to pass a resolution",
+      example: "Der Stadtrat hat gestern einen Beschluss gefasst.",
+    },
+    {
+      group: "Kollokationen",
+      term: "eine Frist einhalten",
+      gloss: "to meet a deadline",
+      example: "Wer die Frist nicht einhält, verliert den Anspruch.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Widerspruch einlegen",
+      gloss: "to lodge an objection",
+      example: "Gegen den Bescheid können Sie innerhalb eines Monats Widerspruch einlegen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "ein Gesetz verabschieden",
+      gloss: "to pass a law",
+      example: "Das Gesetz wurde mit knapper Mehrheit verabschiedet.",
+    },
+    {
+      group: "Kollokationen",
+      term: "Maßnahmen ergreifen",
+      gloss: "to take measures",
+      example: "Die Stadt will Maßnahmen gegen den Leerstand ergreifen.",
+    },
+    {
+      group: "Kollokationen",
+      term: "in Kraft treten",
+      gloss: "to come into force",
+      example: "Die neue Regelung tritt am 1. Januar in Kraft.",
+    },
+    {
+      group: "Kollokationen",
+      term: "auf den Weg bringen",
+      gloss: "to initiate, launch",
+      example: "Die Koalition hat eine Verwaltungsreform auf den Weg gebracht.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "zuständig sein für",
+      gloss: "to be responsible for (+ Akk.)",
+      example: "Für Ihren Antrag ist das Bürgeramt zuständig.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "sich beschweren über",
+      gloss: "to complain about (+ Akk.)",
+      example: "Viele beschweren sich über die langen Wartezeiten.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "verzichten auf",
+      gloss: "to do without, renounce (+ Akk.)",
+      example: "Die Stadt verzichtet auf neue Schulden.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "abstimmen über",
+      gloss: "to vote on (+ Akk.)",
+      example: "Morgen wird über den Haushalt abgestimmt.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "sich einsetzen für",
+      gloss: "to advocate, campaign for (+ Akk.)",
+      example: "Die Initiative setzt sich für mehr Radwege ein.",
+    },
+    {
+      group: "Verben mit Präpositionen",
+      term: "Anspruch haben auf",
+      gloss: "to be entitled to (+ Akk.)",
+      example: "Sie haben Anspruch auf Wohngeld.",
+    },
+    { group: "Nominalisierung", term: "der Rücktritt", gloss: "resignation (zurücktreten)" },
+    { group: "Nominalisierung", term: "der Anstieg", gloss: "rise, increase (ansteigen)" },
+    { group: "Nominalisierung", term: "der Verzicht", gloss: "renunciation (verzichten)" },
+    { group: "Nominalisierung", term: "die Einführung", gloss: "introduction (einführen)" },
+    { group: "Nominalisierung", term: "die Abschaffung", gloss: "abolition (abschaffen)" },
+    { group: "Nominalisierung", term: "die Genehmigung", gloss: "approval, permit (genehmigen)" },
+    { group: "Nominalisierung", term: "die Wirksamkeit", gloss: "effectiveness (wirksam)" },
+    { group: "Nominalisierung", term: "die Öffentlichkeit", gloss: "the public (öffentlich)" },
+    { group: "Register", term: "Amtsdeutsch", gloss: "officialese" },
+    { group: "Register", term: "bürgernah", gloss: "close to the citizens, accessible" },
+    { group: "Register", term: "ordnungsgemäß", gloss: "properly, duly (formell)" },
+    { group: "Register", term: "fristgerecht", gloss: "within the deadline (formell)" },
+  ],
+  exercises: [
+    {
+      type: "mc",
+      prompt: "umsetzen → ___ Umsetzung",
+      options: ["der", "die", "das", "den"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Bilden Sie das Nomen mit Artikel.",
+      prompt: "beschließen → ___ / vorschlagen → ___",
+      answers: [["der Beschluss"], ["der Vorschlag"]],
+    },
+    {
+      type: "mc",
+      prompt: "Die Regierung senkt die Steuern. → die Senkung der Steuern ___ die Regierung",
+      options: ["von", "durch", "der", "mit"],
+      answer: 1,
+      explain: "Das Subjekt eines transitiven Verbs wird zu <b>durch</b> + Akkusativ.",
+    },
+    {
+      type: "fill",
+      instr: "Nominalisieren Sie.",
+      prompt: "Die Mieten steigen. → der ___ ___ Mieten",
+      answers: ["Anstieg", "der"],
+    },
+    {
+      type: "mc",
+      prompt: "Der Minister tritt zurück. → ___",
+      options: [
+        "der Rücktritt vom Minister",
+        "sein Rücktritt",
+        "das Zurücktreten durch den Minister",
+        "seine Zurücktretung",
+      ],
+      answer: 1,
+      explain: "Pronomen werden zu Possessivartikeln; <i>der Rücktritt des Ministers</i> wäre ebenfalls korrekt.",
+    },
+    {
+      type: "fill",
+      instr: "Nominalisieren Sie. Das Adverb wird zum Adjektiv.",
+      prompt: "Das Gesetz wurde schnell verabschiedet. → die ___ Verabschiedung des ___",
+      answers: ["schnelle", "Gesetzes"],
+    },
+    {
+      type: "mc",
+      prompt: "Die Stadt verzichtet auf neue Schulden. → der Verzicht ___ neue Schulden",
+      options: ["von", "für", "auf", "über"],
+      answer: 2,
+    },
+    {
+      type: "fill",
+      instr: "Bilden Sie das Nomen aus dem Adjektiv.",
+      prompt: "wirksam → die ___ / sicher → die ___ / stark → die ___",
+      answers: ["Wirksamkeit", "Sicherheit", "Stärke"],
+    },
+    {
+      type: "match",
+      instr: "Ordnen Sie die Verben den Nomen zu.",
+      pairs: [
+        ["einen Antrag", "stellen"],
+        ["einen Beschluss", "fassen"],
+        ["eine Frist", "einhalten"],
+        ["Widerspruch", "einlegen"],
+        ["Maßnahmen", "ergreifen"],
+        ["in Kraft", "treten"],
+      ],
+    },
+    {
+      type: "mc",
+      instr: "Welcher Satz ist die beste Umformung in den Nominalstil?",
+      prompt: "Nachdem der Stadtrat den Haushalt beschlossen hatte, …",
+      options: [
+        "Nach dem Beschluss des Haushalts durch den Stadtrat …",
+        "Nach dem Beschließen vom Haushalt des Stadtrats …",
+        "Nachdem des Beschlusses des Haushalts …",
+        "Beim Beschluss den Haushalt durch den Stadtrat …",
+      ],
+      answer: 0,
+    },
+    {
+      type: "fill",
+      instr: "Formen Sie in den Verbalstil um.",
+      prompt: "Bei der Einführung der E-Akte gab es Probleme. → Als man die E-Akte ___, gab es Probleme.",
+      answers: [["einführte"]],
+    },
+    {
+      type: "mc",
+      prompt: "sich interessieren für → das Interesse ___",
+      options: ["für", "an", "über", "auf"],
+      answer: 1,
+    },
+    {
+      type: "fill",
+      instr: "Ergänzen Sie die Präpositionen.",
+      prompt: "Für Ihren Antrag ist das Bürgeramt ___. Sie haben Anspruch ___ Wohngeld.",
+      answers: ["zuständig", "auf"],
+    },
+    {
+      type: "order",
+      words: ["Die", "Genehmigung", "des", "Antrags", "durch", "die", "Behörde", "dauerte", "drei", "Monate."],
+    },
+    {
+      type: "mc",
+      prompt: "Was bedeutet »fristgerecht«?",
+      options: ["gerecht verteilt", "innerhalb der Frist", "nach Ablauf der Frist", "ohne Frist"],
+      answer: 1,
+    },
+    {
+      type: "listen",
+      instr: "Radiobeitrag. Hören Sie den Bericht und beantworten Sie die Fragen.",
+      intro: "Ein Beitrag aus der Sendung »Land und Leute« über die Digitalisierung der Ämter.",
+      lines: [
+        {
+          s: "Moderatorin",
+          t: "Wer in Deutschland einen Personalausweis beantragen oder ein Auto anmelden will, braucht oft noch einen Termin im Amt und viel Geduld. Dabei hatte die Politik schon vor Jahren die vollständige Digitalisierung der Verwaltung versprochen. Unser Reporter Jan Petersen war in einer Stadt, die es anders machen will.",
+        },
+        {
+          s: "Jan Petersen",
+          t: "Ich bin in Neuenstadt, einer Kleinstadt mit knapp dreißigtausend Einwohnern. Hier hat der Stadtrat vor drei Jahren einen ungewöhnlichen Beschluss gefasst: Jeder Antrag soll auch online gestellt werden können, und zwar ohne Ausdrucken, Unterschreiben und Einscannen. Die Umsetzung dieses Beschlusses war allerdings mühsamer als erwartet.",
+        },
+        {
+          s: "Bürgermeisterin Sabine Wolter",
+          t: "Das größte Problem war nicht die Technik, sondern die Zuständigkeit. Für viele Verfahren sind Land oder Bund zuständig, und deren Software ließ sich nicht einfach mit unserer verbinden. Wir haben deshalb mit kleinen Schritten angefangen: Wohngeld, Hundesteuer, Anwohnerparken. Inzwischen werden zwei Drittel aller Anträge digital eingereicht.",
+        },
+        {
+          s: "Jan Petersen",
+          t: "Nicht alle sind begeistert. Ältere Bürgerinnen und Bürger beschweren sich, dass die persönliche Beratung zu kurz komme. Die Stadt hat darauf reagiert und bietet zweimal pro Woche eine offene Sprechstunde an, in der Ehrenamtliche beim Ausfüllen der Formulare helfen.",
+        },
+        {
+          s: "Bürgermeisterin Sabine Wolter",
+          t: "Bürgernah heißt für mich nicht, dass alle ins Rathaus kommen müssen. Es heißt, dass niemand allein gelassen wird. Die Mitarbeiter, die früher Akten sortiert haben, beraten heute Menschen. Das ist die eigentliche Reform.",
+        },
+        {
+          s: "Jan Petersen",
+          t: "Ein Problem bleibt: die Finanzierung. Der Haushalt der Stadt ist knapp, und die Fördermittel des Landes laufen im nächsten Jahr aus. Ob die Wirksamkeit des Projekts ausreicht, um weitere Mittel zu bekommen, soll eine unabhängige Prüfung im Frühjahr zeigen. Andere Kommunen schauen jedenfalls schon genau hin: Allein in diesem Jahr waren Delegationen aus elf Städten hier, um sich das Modell erklären zu lassen. Für Radio Land und Leute, Jan Petersen.",
+        },
+      ],
+      questions: [
+        {
+          q: "Was hat der Stadtrat beschlossen?",
+          options: [
+            "Alle Ämter sollen geschlossen werden.",
+            "Jeder Antrag soll vollständig online gestellt werden können.",
+            "Das Rathaus soll neue Computer bekommen.",
+            "Anträge sollen nur noch per Post eingereicht werden.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was war laut der Bürgermeisterin das größte Problem?",
+          options: ["Die Technik.", "Die Zuständigkeit.", "Der Datenschutz.", "Der Widerstand der Mitarbeiter."],
+          answer: 1,
+        },
+        {
+          q: "Wie viele Anträge werden inzwischen digital eingereicht?",
+          options: ["Etwa ein Drittel.", "Die Hälfte.", "Zwei Drittel.", "Fast alle."],
+          answer: 2,
+        },
+        {
+          q: "Worüber beschweren sich ältere Menschen?",
+          options: [
+            "Über zu hohe Gebühren.",
+            "Darüber, dass die persönliche Beratung zu kurz kommt.",
+            "Über die Öffnungszeiten des Rathauses.",
+            "Über die Hundesteuer.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was bedeutet »bürgernah« für die Bürgermeisterin?",
+          options: [
+            "Dass alle ins Rathaus kommen.",
+            "Dass niemand allein gelassen wird.",
+            "Dass die Verwaltung billiger wird.",
+            "Dass die Bürger mitentscheiden.",
+          ],
+          answer: 1,
+        },
+        {
+          q: "Was soll im Frühjahr geschehen?",
+          options: [
+            "Das Projekt wird beendet.",
+            "Die Fördermittel werden verdoppelt.",
+            "Eine unabhängige Prüfung soll die Wirksamkeit untersuchen.",
+            "Der Stadtrat wird neu gewählt.",
+          ],
+          answer: 2,
+        },
+      ],
+    },
+    {
+      type: "dictation",
+      text: "Nach der Verabschiedung des Gesetzes können Bürger ihre Anträge fristgerecht und vollständig online stellen.",
+    },
+  ],
+};
+
+export default lesson;
