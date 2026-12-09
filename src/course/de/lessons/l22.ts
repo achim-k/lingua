@@ -219,7 +219,7 @@ const lesson: Lesson = {
     {
       type: "fill",
       instr: "Trennbar oder untrennbar? Ergänzen Sie im Präsens.",
-      prompt: "Ein Gerücht ___ im Büro ___. Wir ___ uns stundenlang über Reisen.",
+      prompt: "Ein Gerücht ___ im Büro ___ (umgehen). Wir ___ uns stundenlang über Reisen (unterhalten).",
       answers: ["geht", "um", "unterhalten"],
     },
     {

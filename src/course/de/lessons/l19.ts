@@ -217,7 +217,7 @@ const lesson: Lesson = {
     {
       type: "fill",
       instr: "Futur II: Prognose für einen Zeitpunkt in der Zukunft.",
-      prompt: "Bis 2040 ___ die meisten Routinejobs ___ ___.",
+      prompt: "Bis 2040 ___ die meisten Routinejobs ___ ___ (verschwinden).",
       answers: ["werden", "verschwunden", "sein"],
     },
     {

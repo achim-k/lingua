@@ -180,7 +180,7 @@ const lesson: Lesson = {
     {
       type: "fill",
       instr: "Ergänzen Sie den Infinitiv Perfekt.",
-      prompt: "Der Einbrecher muss durch das Fenster ___ ___. Er soll das Geld ___ ___.",
+      prompt: "Der Einbrecher muss durch das Fenster ___ ___ (kommen). Er soll das Geld ___ ___ (stehlen).",
       answers: ["gekommen", "sein", "gestohlen", "haben"],
     },
     {

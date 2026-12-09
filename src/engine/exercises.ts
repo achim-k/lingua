@@ -46,6 +46,8 @@ export interface ExerciseView {
   restore(state: AnswerState): void;
   /** True if the exercise has text inputs (shows the accent keys). */
   typing?: boolean;
+  /** True if the exercise checks itself as soon as it is complete (no Check button needed). */
+  instant?: boolean;
 }
 
 type Renderer<E extends Exercise> = (ex: E, el: HTMLElement, onChange: () => void) => ExerciseView;
@@ -108,6 +110,7 @@ const mc: Renderer<MultipleChoice> = (ex, el, onChange) => {
       const ok = sel === ex.answer;
       return { score: ok ? 1 : 0, msg: ok ? "" : `${ui().answer} <b>${ex.options[ex.answer] ?? ""}</b>` };
     },
+    instant: true,
   };
 };
 
@@ -308,12 +311,67 @@ const match: Renderer<Match> = (ex, el, onChange) => {
         paired++;
       }
     },
+    instant: true,
     check: () => ({
       score: left.length / (left.length + errors),
       msg: errors ? ui().wrongMatches(errors) : "",
     }),
   };
 };
+
+type Question = { q: string; options: readonly string[]; answer: number };
+
+const questionsHtml = (questions: readonly Question[]): string =>
+  questions
+    .map(
+      (q, k) =>
+        `<div class="subq" data-k="${k}"><div class="q">${q.q}</div><div class="opts">${q.options
+          .map((o, i) => `<button type="button" class="opt" data-i="${i}">${o}</button>`)
+          .join("")}</div></div>`,
+    )
+    .join("");
+
+/**
+ * Questions under a text or audio: each answer is marked right or wrong as soon as it is tapped,
+ * and can't be changed after that. The exercise checks itself once every question is answered.
+ */
+function wireQuestions(el: HTMLElement, questions: readonly Question[], onChange: () => void) {
+  const sel = questions.map(() => -1);
+  const groups = $$(".subq", el);
+  const mark = (k: number): void => {
+    const group = groups[k];
+    const answer = questions[k]?.answer;
+    if (!group) return;
+    group.classList.add("answered");
+    $$(".opt", group).forEach((b, i) => {
+      if (i === answer) b.classList.add("right");
+      else if (i === sel[k]) b.classList.add("wrong");
+    });
+  };
+  groups.forEach((group, k) => {
+    for (const b of $$<HTMLButtonElement>(".opt", group)) {
+      b.onclick = () => {
+        if ((sel[k] ?? -1) >= 0) return;
+        sel[k] = Number(b.dataset.i);
+        mark(k);
+        onChange();
+      };
+    }
+  });
+  return {
+    ready: () => sel.every((s) => s >= 0),
+    save: () => [...sel],
+    restore(state: AnswerState) {
+      nums(state).forEach((v, k) => {
+        const n = questions[k]?.options.length ?? 0;
+        if (v < 0 || v >= n) return;
+        sel[k] = v;
+        mark(k);
+      });
+    },
+    right: () => sel.filter((s, k) => s === questions[k]?.answer).length,
+  };
+}
 
 const playerHtml = (): string => `<div class="player">
     <button type="button" class="btn small" data-play="normal">${sayIcon} ${esc(ui().play)}</button>
@@ -397,19 +455,10 @@ function wirePlayer(
 }
 
 const listen: Renderer<Listening> = (ex, el, onChange) => {
-  const sel = ex.questions.map(() => -1);
-  let done = false;
   el.innerHTML = `<div class="instr">${ex.instr ?? ui().instr.listen}</div>
     ${ex.intro ? `<div class="q">${ex.intro}</div>` : ""}
     ${playerHtml()}
-    ${ex.questions
-      .map(
-        (q, k) =>
-          `<div class="subq" data-k="${k}"><div class="q">${q.q}</div><div class="opts">${q.options
-            .map((o, i) => `<button type="button" class="opt" data-i="${i}">${o}</button>`)
-            .join("")}</div></div>`,
-      )
-      .join("")}
+    ${questionsHtml(ex.questions)}
     <div class="transcript" hidden></div>`;
   wirePlayer(
     el,
@@ -424,41 +473,14 @@ const listen: Renderer<Listening> = (ex, el, onChange) => {
         onLine,
       }),
   );
-  const groups = $$(".subq", el);
-  groups.forEach((group, k) => {
-    const opts = $$<HTMLButtonElement>(".opt", group);
-    for (const b of opts) {
-      b.onclick = () => {
-        if (done) return;
-        sel[k] = Number(b.dataset.i);
-        for (const x of opts) x.classList.toggle("sel", x === b);
-        onChange();
-      };
-    }
-  });
+  const qs = wireQuestions(el, ex.questions, onChange);
   return {
-    ready: () => sel.every((s) => s >= 0),
-    save: () => [...sel],
-    restore(state) {
-      nums(state).forEach((v, k) => {
-        const group = groups[k];
-        const opts = group ? $$(".opt", group) : [];
-        if (v < 0 || v >= opts.length) return;
-        sel[k] = v;
-        selectOpt(opts, v);
-      });
-    },
+    ready: qs.ready,
+    save: qs.save,
+    restore: qs.restore,
+    instant: true,
     check() {
-      done = true;
-      let ok = 0;
-      groups.forEach((group, k) => {
-        const answer = ex.questions[k]?.answer;
-        if (sel[k] === answer) ok++;
-        $$(".opt", group).forEach((b, i) => {
-          if (i === answer) b.classList.add("right");
-          else if (i === sel[k]) b.classList.add("wrong");
-        });
-      });
+      const ok = qs.right();
       const tr = $(".transcript", el);
       tr.hidden = false;
       tr.innerHTML =
@@ -507,53 +529,17 @@ const dictation: Renderer<Dictation> = (ex, el, onChange) => {
 };
 
 const reading: Renderer<Reading> = (ex, el, onChange) => {
-  const sel = ex.questions.map(() => -1);
-  let done = false;
   el.innerHTML = `<div class="instr">${ex.instr ?? ui().instr.read}</div>
     <article class="reading">${ex.title ? `<h3>${ex.title}</h3>` : ""}${ex.text.map((p) => `<p>${p}</p>`).join("")}</article>
-    ${ex.questions
-      .map(
-        (q, k) =>
-          `<div class="subq" data-k="${k}"><div class="q">${q.q}</div><div class="opts">${q.options
-            .map((o, i) => `<button type="button" class="opt" data-i="${i}">${o}</button>`)
-            .join("")}</div></div>`,
-      )
-      .join("")}`;
-  const groups = $$(".subq", el);
-  groups.forEach((group, k) => {
-    const opts = $$<HTMLButtonElement>(".opt", group);
-    for (const b of opts) {
-      b.onclick = () => {
-        if (done) return;
-        sel[k] = Number(b.dataset.i);
-        for (const x of opts) x.classList.toggle("sel", x === b);
-        onChange();
-      };
-    }
-  });
+    ${questionsHtml(ex.questions)}`;
+  const qs = wireQuestions(el, ex.questions, onChange);
   return {
-    ready: () => sel.every((s) => s >= 0),
-    save: () => [...sel],
-    restore(state) {
-      nums(state).forEach((v, k) => {
-        const group = groups[k];
-        const opts = group ? $$(".opt", group) : [];
-        if (v < 0 || v >= opts.length) return;
-        sel[k] = v;
-        selectOpt(opts, v);
-      });
-    },
+    ready: qs.ready,
+    save: qs.save,
+    restore: qs.restore,
+    instant: true,
     check() {
-      done = true;
-      let ok = 0;
-      groups.forEach((group, k) => {
-        const answer = ex.questions[k]?.answer;
-        if (sel[k] === answer) ok++;
-        $$(".opt", group).forEach((b, i) => {
-          if (i === answer) b.classList.add("right");
-          else if (i === sel[k]) b.classList.add("wrong");
-        });
-      });
+      const ok = qs.right();
       const n = ex.questions.length;
       return { score: ok / n, msg: ok < n ? ui().listenRight(ok, n) : "" };
     },

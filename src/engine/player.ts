@@ -13,8 +13,9 @@ export type Step =
    * ref = "<lesson>:<index>" or "c<unit>:<index>": a wrong answer becomes a review card.
    * card = a review card key: the answer moves the card in the review schedule.
    * weight = how much the item counts towards the session score (default 1).
+   * topic = the grammar of the lesson it comes from, shown in mixed runs (quiz, review, tests).
    */
-  | { kind: "ex"; ex: Exercise; ref?: string; card?: string; weight?: number };
+  | { kind: "ex"; ex: Exercise; ref?: string; card?: string; weight?: number; topic?: string };
 
 export interface SessionOptions {
   kicker: string;
@@ -140,11 +141,14 @@ function footer(label: string, onClick: () => void, opts: { disabled?: boolean; 
 function renderExerciseStep(s: Session, step: Extract<Step, { kind: "ex" }>, stage: HTMLElement): void {
   const exTotal = s.steps.filter((x) => x.kind === "ex").length;
   const n = s.steps.slice(0, s.index + 1).filter((x) => x.kind === "ex").length;
-  stage.innerHTML = `<p class="muted small">${ui().exerciseOf(n, exTotal)}</p><div class="ex-body"></div>`;
+  const topic = step.topic ? ` <span class="topic">${esc(step.topic)}</span>` : "";
+  stage.innerHTML = `<p class="muted small ex-meta">${ui().exerciseOf(n, exTotal)}${topic}</p><div class="ex-body"></div>`;
   const body = $(".ex-body", stage);
   let btn: HTMLButtonElement | null = null;
   const exView = renderExercise(step.ex, body, () => {
     if (btn) btn.disabled = !exView.ready();
+    // Choice exercises check themselves once answered: no extra tap on Check.
+    if (exView.instant && exView.ready() && !entry.checked) btn?.click();
   });
   wireSay(body);
   const entry = { view: exView, checked: false };
@@ -209,6 +213,7 @@ function renderExerciseStep(s: Session, step: Extract<Step, { kind: "ex" }>, sta
       showFeedback(exView.check());
     } else {
       btn.disabled = !exView.ready();
+      if (exView.instant && exView.ready()) btn.click();
     }
   }
 }

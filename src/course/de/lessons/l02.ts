@@ -200,7 +200,7 @@ const lesson: Lesson = {
     },
     {
       type: "fill",
-      prompt: "Die Messungen waren ungenau. Sie müssen noch einmal ___ ___.",
+      prompt: "Die Messungen waren ungenau. Sie müssen noch einmal ___ ___ (wiederholen).",
       answers: ["wiederholt", "werden"],
     },
     {

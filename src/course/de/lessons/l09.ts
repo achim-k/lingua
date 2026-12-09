@@ -198,7 +198,7 @@ const lesson: Lesson = {
     {
       type: "fill",
       instr: "Infinitiv Perfekt: Ergänzen Sie.",
-      prompt: "Er behauptet, zehn Jahre im Ausland ___ ___ ___.",
+      prompt: "Er behauptet, zehn Jahre im Ausland ___ ___ ___ (arbeiten).",
       answers: ["gearbeitet", "zu", "haben"],
     },
     {

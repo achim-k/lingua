@@ -1506,3 +1506,18 @@ a.course-pill {
     animation: none;
   }
 }
+
+/* Grammar topic of an exercise shown outside its lesson (quiz, review, tests) */
+.ex-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+.topic {
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--edge);
+  color: var(--accent);
+  font-weight: 600;
+}

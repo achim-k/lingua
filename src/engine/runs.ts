@@ -79,7 +79,15 @@ async function buildTest(course: Course, ids: readonly number[], shape: TestShap
   return [...written, ...pick(listening, shape.listens), ...pick(dictation, shape.dictations)];
 }
 
-const toSteps = (items: readonly Tagged[]): Step[] => items.map((t): Step => ({ kind: "ex", ex: t.ex, ref: t.ref }));
+/** The grammar topic of the lesson behind a ref ("<lesson>:<index>"), for exercises shown out of their lesson. */
+function topicOf(course: Course, ref: string | undefined): { topic: string } | Record<string, never> {
+  const id = Number(ref?.match(/^(\d+):/)?.[1]);
+  const grammar = course.lessons.find((l) => l.id === id)?.grammar;
+  return grammar ? { topic: grammar } : {};
+}
+
+const toSteps = (course: Course, items: readonly Tagged[]): Step[] =>
+  items.map((t): Step => ({ kind: "ex", ex: t.ex, ref: t.ref, ...topicOf(course, t.ref) }));
 
 export async function playCheckpoint(course: Course, unitId: number): Promise<void> {
   const unit = course.units.find((u) => u.id === unitId);
@@ -88,7 +96,7 @@ export async function playCheckpoint(course: Course, unitId: number): Promise<vo
   const drawn = await buildTest(course, unit.lessons, course.checkpointShape);
   const own = ((await course.loadCheckpoint?.(unitId)) ?? []).map((ex, k): Tagged => ({ ex, ref: `c${unitId}:${k}` }));
   // Hand-written checkpoint items come first (they are the unit's own test), then the mixed lesson items.
-  const steps = toSteps([...own, ...shuffle(drawn)]);
+  const steps = toSteps(course, [...own, ...shuffle(drawn)]);
   const title = `${ui().checkpoint} ${unitId} · ${unit.title}`;
   startSession({
     kicker: title,
@@ -122,12 +130,13 @@ export async function playFinal(course: Course): Promise<void> {
   const own = (await course.loadFinal?.()) ?? [];
   let steps: Step[];
   if (!own.length) {
-    steps = toSteps(drawn);
+    steps = toSteps(course, drawn);
   } else {
     // Hand-written exam parts plus drawn lesson items, grouped by part. Each part counts equally.
     const parts: Step[][] = [[], [], [], [], []];
     for (const ex of own) parts[finalPart(ex)]?.push({ kind: "ex", ex });
-    for (const t of drawn) parts[finalPart(t.ex)]?.push({ kind: "ex", ex: t.ex, ref: t.ref });
+    for (const t of drawn)
+      parts[finalPart(t.ex)]?.push({ kind: "ex", ex: t.ex, ref: t.ref, ...topicOf(course, t.ref) });
     steps = parts.flatMap((p) => p.map((step): Step => ({ ...step, weight: 1 / p.length }) as Step));
   }
   const title = ui().finalTest;
@@ -217,7 +226,7 @@ export async function playReview(course: Course): Promise<boolean> {
       if (lesson && item) steps.push({ kind: "ex", ex: vocabExercise(item, card.box, lesson.vocab), card: key });
     } else {
       const ex = await exerciseForRef(course, key.slice(2));
-      if (ex) steps.push({ kind: "ex", ex, card: key });
+      if (ex) steps.push({ kind: "ex", ex, card: key, ...topicOf(course, key.slice(2)) });
     }
   }
   if (!steps.length) return false;
@@ -269,7 +278,7 @@ export async function playQuiz(course: Course): Promise<boolean> {
   const title = ui().quiz;
   startSession({
     kicker: title,
-    steps: toSteps(items),
+    steps: toSteps(course, items),
     track: false,
     onFinish: (pct) => {
       showResult({ pct, pass: null, title, retry: { label: ui().newQuiz, run: () => void playQuiz(course) } });
